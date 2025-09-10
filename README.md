@@ -23,3 +23,5 @@ $ make install
 sudo cp libnss_libvirt.so /lib/x86_64-linux-gnu/libnss_libvirt.so.2
 sudo ldconfig
 ```
+
+Edit /etc/nsswitch.conf, add libvirt at the end of the hosts line.
